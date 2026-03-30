@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!--вказую мову сторінки -->
+<html lang="uk">
+    <head>
+        <meta charset="utf-8">
+        <!--даю назву сторінці та тут же підкулючаю css для того щоб потім стилізувати сайт-->
+        <title>Домашній улюбленець</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <!--починаю робити третю сторінку -->
+    <body>
+        <div class="top">
+            <header>
+                <h1>Що ви маєте мати вдома</h1>
+                <h2>Якщо ви хочете завести таке чудо, то вам потрібні ці речі </h2>
+            </header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li> <!--тут я вказую сторінки які я створила до початку написання коду та даю ім назви -->
+                    <li><a href="about.html">Черепаха як домашній улюбленець</a></li>
+                    <li><a href="galery.html">Черепаха як домашній улюбленець</a></li>
+                    <li class="dropdown">
+                        <a href="tips.html">Поради за доглядом</a>
+                        <ul class="dropdown-content">
+                            <li><a href="tips.html#p1"> догляд за панциром</a></li>
+                            <li><a href="tips.html#p2">Привчання до рук і контакту</a></li>
+                            <li><a href="tips.html#p3">Найголовніше</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="cont.html">контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+        <main>    <!--добавляю фоторграфії таким самим способом як на попередній сторінці -->
+            <section class="index-block">
+                <h2>акваріум мінімум на 100 літрів з берегом:</h2>
+                <img src="img/akv.jpg" width="200" alt="">
+                <img src="img/shopping.webp" width="200" alt="">
+            </section>
+            <section class="index-block">
+                <h2>Необхідні лампи:</h2>
+                <img src="img/lmp1.webp" width="200" alt="">
+                <img src="img/lmp2.webp" width="200" alt="">
+            </section>
+            <section class="index-block">
+                <h2>Обігрівач та фільтр:</h2>
+                <img src="img/ob.jpg" width="200" alt="">
+                <img src="img/fl.webp" width="200" alt="">
+            </section>
+            <section class="index-block">
+                <h2>Гроші:</h2>
+                <img src="img/gr.jpg" width="300" alt="">
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Копитова Вікторія <a href="#" id="back-to-top" title="наверх">&uarr;</a></p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--вказую мову сторінки -->
+<html lang="uk">
+    <head>
+        <meta charset="utf-8">
+        <!--даю назву сторінці та тут же підкулючаю css для того щоб потім стилізувати сайт-->
+        <title>Домашній улюбленець</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <!--роблю сторінку з контактами-->
+    <body>
+        <div class="top">
+            <header>
+                <h2>Контакти</h2>
+                <h3>Якщо у вас виникли питання або хочете побачити більше фотографій Бьянки, то так ви зможете звʼязатись зі мною: </h3>
+            </header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li> <!--тут я вказую сторінки які я створила до початку написання коду та даю ім назви -->
+                    <li><a href="about.html">Черепаха як домашній улюбленець</a></li>
+                    <li><a href="galery.html">Черепаха як домашній улюбленець</a></li>
+                    <li class="dropdown">
+                        <a href="tips.html">Поради за доглядом</a>
+                        <ul class="dropdown-content">
+                            <li><a href="tips.html#p1"> догляд за панциром</a></li>
+                            <li><a href="tips.html#p2">Привчання до рук і контакту</a></li>
+                            <li><a href="tips.html#p3">Найголовніше</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="cont.html">контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+        <main>
+            <section>
+                <table> <!--роблю табличку з моєю контактною інформацією-->
+                    <tr> <!--створюю рядок таблиці-->
+                        <th>тип з'язку</th> <!--а команда th- table header це як заголовки до кожного ствопчика-->
+                        <th>інформація</th>
+                    </tr>
+                    <tr>
+                        <td>     Email</td> <!-- а тут вже просто комірка з даними-->
+                        <td>okasyan81@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>      номер телефону</td>
+                        <td>+380506979632</td>
+                    </tr>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Копитова Вікторія <a href="#" id="back-to-top" title="наверх">&uarr;</a></p>
+        </footer>
+    </body>
+</html>
